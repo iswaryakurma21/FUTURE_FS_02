@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Client Lead Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Client Lead Management System</h1>
+
+<h3>Add New Lead</h3>
+
+<input id="name" placeholder="Client Name">
+<input id="email" placeholder="Client Email">
+
+<select id="source">
+<option>Website</option>
+<option>Instagram</option>
+<option>Referral</option>
+</select>
+
+<button onclick="addLead()">Add Lead</button>
+
+<h3>Lead List</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Source</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody id="leadTable"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
